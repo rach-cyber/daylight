@@ -31,3 +31,11 @@ Pop-ups, sound and browser notifications work while the page is open. For remind
 - Prices can be typed in, or fetched for US-listed shares with a free [Finnhub](https://finnhub.io) key (Stocks page, bottom). The key stays in your browser.
 - **Get today's rates** on the wealth page uses the public Frankfurter API.
 - Portfolio checks compare your holdings with limits you set. They are general information, not financial advice.
+
+## Light and dark
+
+Set the switch under the logo to **Auto** and the planner turns dark at 7 pm and light at 7 am, by the device's clock. Both times can be changed in **Settings & sync**.
+
+## Google Calendar
+
+Live Google Calendar sync uses Claude's own connection, so it works only in the copy of this planner inside Claude. On this site, use **Download reminders (.ics)** instead.
