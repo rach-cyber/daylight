@@ -38,12 +38,12 @@ Set the switch under the logo to **Auto** and the planner turns dark at 7 pm and
 
 ## Google Calendar
 
-The Calendar page signs in to Google directly. It needs a free OAuth client ID, set up once:
+The Google button on the Calendar page opens the settings, where you sign in to Google directly. It needs a free OAuth client ID, set up once:
 
 1. In [Google Cloud](https://console.cloud.google.com/projectcreate), create a project and enable the [Google Calendar API](https://console.cloud.google.com/apis/library/calendar-json.googleapis.com).
 2. In [Google Auth Platform](https://console.cloud.google.com/auth/overview), press **Get started**, choose **External**, and add your own email as a test user under **Audience**.
 3. Under **Clients**, create a **Web application**. As the authorised JavaScript origin, enter `https://<username>.github.io` with no path after it.
-4. Paste the client ID on the Calendar page, then sign in. The client secret is not used; never put it in this repository.
+4. Press the Google button on the Calendar page, paste the client ID, then sign in. The client secret is not used; never put it in this repository.
 
 Google's browser sign-in lasts about an hour. After that, press **Sign in again**.
 
