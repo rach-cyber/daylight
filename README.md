@@ -38,4 +38,15 @@ Set the switch under the logo to **Auto** and the planner turns dark at 7 pm and
 
 ## Google Calendar
 
-Live Google Calendar sync uses Claude's own connection, so it works only in the copy of this planner inside Claude. On this site, use **Download reminders (.ics)** instead.
+The Calendar page signs in to Google directly. It needs a free OAuth client ID, set up once:
+
+1. In [Google Cloud](https://console.cloud.google.com/projectcreate), create a project and enable the [Google Calendar API](https://console.cloud.google.com/apis/library/calendar-json.googleapis.com).
+2. In [Google Auth Platform](https://console.cloud.google.com/auth/overview), press **Get started**, choose **External**, and add your own email as a test user under **Audience**.
+3. Under **Clients**, create a **Web application**. As the authorised JavaScript origin, enter `https://<username>.github.io` with no path after it.
+4. Paste the client ID on the Calendar page, then sign in. The client secret is not used; never put it in this repository.
+
+Google's browser sign-in lasts about an hour. After that, press **Sign in again**.
+
+## Weather and other APIs
+
+In **Settings & sync**, enter a city for a five-day forecast from [Open-Meteo](https://open-meteo.com), or add any service that returns JSON and choose the field to show on Home. The service must be on https and must allow calls from web pages. Keys are kept in this browser, are not synced, and are sent only to the address you enter.
