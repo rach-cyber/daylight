@@ -47,6 +47,16 @@ The Google button on the Calendar page opens the settings, where you sign in to 
 
 Google's browser sign-in lasts about an hour. After that, press **Sign in again**.
 
+## Food and calories
+
+Describe a meal and the app splits it into items with estimated calories, which you can correct before saving. Without a key it uses a built-in list of common foods. For better estimates, add a [Gemini API key](https://aistudio.google.com/apikey) on the Food page; your meal descriptions are then sent to Google. The key stays in this browser.
+
+Estimates are approximate and are not medical advice.
+
+## Keeping the focus timer on top
+
+Press **Keep on top** in the Focus card. Chrome and Edge open a small floating window with controls; Safari uses picture-in-picture.
+
 ## Weather and other APIs
 
 In **Settings & sync**, enter a city for a five-day forecast from [Open-Meteo](https://open-meteo.com), or add any service that returns JSON and choose the field to show on Home. The service must be on https and must allow calls from web pages. Keys are kept in this browser, are not synced, and are sent only to the address you enter.
